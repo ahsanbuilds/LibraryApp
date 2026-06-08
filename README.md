@@ -20,4 +20,4 @@ A Java Swing desktop application demonstrating core software development concept
 2. Clone this repository
 3. Import as existing Java project in Eclipse
 4. Add JUnit 5 to Build Path
-5. Run LibraryAppUI.java as Java Application
+5. Run LibraryAppUI.java as Java Application 
